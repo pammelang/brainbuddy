@@ -1,0 +1,10 @@
+# Font files will be placed here
+# You can download ComicNeue font from:
+# https://fonts.google.com/specimen/Comic+Neue
+# 
+# Required files:
+# - ComicNeue-Regular.ttf
+# - ComicNeue-Bold.ttf
+#
+# Or remove the font references from pubspec.yaml to use default fonts
+
